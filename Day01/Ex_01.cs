@@ -8,7 +8,7 @@ namespace Ex_01
     {
         static void Main(string[] args)
         {
-            string path = Path.Combine("Exercicio01", "Ex_01_input", "input.txt");
+            string path = Path.Combine("Day01", "Ex_01_input", "input.txt");
             StreamReader reader = new StreamReader(path);
             string line;
             int id;
